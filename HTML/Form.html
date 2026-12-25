@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Form</title>
+    </head>
+    <body>
+        <form action="" method="post">
+            <label for="studentName">Name of student:</label>
+            <input type="text" id="studentName" name="studentName"><br><br>
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br><br>
+
+            <label for="dateOfBirth">Date of Birth:</label>
+            <input type="date" id="dateOfBirth" name="dateOfBirth"><br><br>
+
+            <span>Course:</span><br>
+            <input type="radio" id="bscCs" name="course" value="B.Sc. CS">
+            <label for="bscCs">B.Sc. CS</label><br>
+
+            <input type="radio" id="bca" name="course" value="BCA">
+            <label for="bca">BCA</label><br>
+
+            <input type="radio" id="bcs" name="course" value="B.C.S">
+            <label for="bcs">B.C.S</label><br><br>
+
+            <input type="checkbox" id="scholarship" name="scholarship">
+            <label for="scholarship">Scholarship</label><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

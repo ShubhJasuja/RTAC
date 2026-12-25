@@ -1,0 +1,331 @@
+body {
+    margin: 0;
+    font-family: "Source Sans Pro", Arial, sans-serif;
+}
+
+body > header {
+    min-height:64px;
+    display: flex;
+    align-items: center;
+    padding-inline: 48px;
+    gap: 24px;
+    background: linear-gradient(89deg, #13175B, #07547A);
+    color: #FFFFFF;
+    font: 12px/16px "Source Sans Pro", Arial, sans-serif;
+    box-shadow: 0 3px 6px #00000029;
+}
+
+header nav ul {
+    display: flex;
+    gap: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav a {
+    color : inherit;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    min-height: 64px;
+    box-sizing: border-box;
+    padding-inline: 12px;
+    border-bottom: 3px solid transparent;
+}
+
+header nav a[aria-current="page"] {
+    border-bottom-color: #FFFFFF;
+}
+
+main {
+    padding: 16px 48px 32px;
+}
+
+main nav[aria-label="Breadcrumb"] {
+    font-size: 12px;
+    line-height: 16px;
+    color: #606060;
+    margin-inline: -48px;
+    padding-inline: 48px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.agent-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+#branch-select {
+    width: 190px;
+    min-height: 28px;
+    padding-inline: 8px;
+    border: 1px solid #B2B2B2;
+    border-radius: 3px;
+    background-color: #FFFFFF;
+    font: inherit;
+}
+
+.license-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-inline-start: 20px;
+}
+
+.license-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 100px;
+    min-height: 28px;
+    padding-inline: 8px;
+    box-sizing: border-box;
+    border-radius: 3px;
+    color: #FFFFFF;
+}
+
+.license-badge.purchased {
+    background-color: #006FE1;
+}
+
+.license-badge.used {
+    background-color: #069A67;
+}
+
+.table-frame {
+    margin-top: 16px;
+    overflow-x: auto;
+    background-color: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 4px;
+    box-shadow: 0 5px 12px #A8A8A829;
+    padding-inline: 28px;
+}
+
+.agents-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 14px;
+}
+
+.agents-table th,
+.agents-table td {
+    padding: 8px 12px 8px 2px;
+    text-align: left;
+    vertical-align: middle;
+    box-sizing: border-box;
+}
+
+.agents-table thead th {
+    height: 60px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #606060;
+    border-bottom: 2px solid #084D77;
+}
+
+.agents-table tbody td {
+    height: 68px;
+    color: #262626;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.table-status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background-color: #FFC6C6;
+    font-size: 12px;
+}
+
+.agents-table td:last-child button {
+    width: 32px;
+    height: 32px;
+    display: inline-grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 6px #00000029;
+}
+
+.add-agent {
+    margin-inline-start: auto;
+    min-height: 28px;
+    padding-inline: 12px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #084D77;
+    color: #FFFFFF;
+}
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.table-footer nav {
+    display: flex;
+    gap: 4px;
+}
+
+.table-footer button {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0 6px;
+    border: 0;
+    border-radius: 3px;
+    background-color: transparent;
+    color: #2A4583;
+    font: inherit;
+}
+
+.table-footer button[aria-current="page"] {
+    background-color: #2A4583;
+    color: #FFFFFF;
+}
+
+.payment-alert {
+    color: #FD0000;
+    font-weight: 700;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-inline-start: auto;
+}
+
+.quick-help {
+    min-width: 176px;
+    min-height: 34px;
+    padding-inline: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    background-color: transparent;
+    color: inherit;
+    font: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    }
+
+.header-icon {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    background-color: transparent;
+    color: inherit;
+    font-size: 18px;
+    display: inline-grid;
+    place-items: center;
+}
+
+.profile-avatar {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.brand-name {
+    font-weight: 600;
+    line-height: 14px;
+}
+
+main nav[aria-label="Breadcrumb"] a {
+    color: inherit;
+    text-decoration: none;
+    
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.company-logo {
+    width: 64px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.nav-caret {
+    margin-inline-start: 4px;
+}
+
+@media (min-width: 1200px) {
+    body > header {
+        gap: 0;
+    }
+
+    .brand {
+        flex: 0 0 216px;
+    }
+
+    header nav ul {
+        display: grid;
+        grid-template-columns: 90px 90px 118px 136px 98px;
+    }
+
+    header nav a {
+        justify-content: center;
+        padding-inline: 0;
+    }
+}
+
+.header-icon[aria-label="Notifications"] {
+    position: relative;
+}
+
+.header-icon[aria-label="Notifications"]::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    right: 4px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #F7C544;
+}
+
+.quick-help span {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.profile-slot {
+    display: flex;
+    align-items: center;
+    padding-inline-start: 16px;
+    border-inline-start: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.header-icon .material-symbols-outlined {
+    font-weight: 300;
+}
