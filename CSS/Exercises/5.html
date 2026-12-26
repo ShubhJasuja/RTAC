@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Display Layouts</title>
+  <style>
+    .layout {
+      border: 1px solid #999;
+      margin-bottom: 20px;
+      padding: 10px;
+    }
+
+    .item {
+      background-color: #e8f0fe;
+      border: 1px solid #3367d6;
+      padding: 8px;
+      margin: 4px;
+    }
+
+    .block .item {
+      display: block;
+    }
+
+    .flex {
+      display: flex;
+      gap: 8px;
+    }
+
+    .inline .item {
+      display: inline;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Display Layouts</h1>
+
+  <h2>Block</h2>
+  <div class="layout block">
+    <div class="item">I am sat next to a sibling element</div>
+    <div class="item">If the writing direction is horizontal.</div>
+  </div>
+
+  <h2>Flex</h2>
+  <div class="layout flex">
+    <div class="item">I am sat next to a sibling element</div>
+    <div class="item">If the writing direction is horizontal.</div>
+  </div>
+
+  <h2>Inline</h2>
+  <div class="layout inline">
+    <div class="item">I am sat next to a sibling element</div>
+    <div class="item">If the writing direction is horizontal.</div>
+  </div>
+
+  <h2>Grid</h2>
+  <div class="layout grid">
+    <div class="item">I am sat next to a sibling element</div>
+    <div class="item">If the writing direction is horizontal.</div>
+  </div>
+</body>
+</html>

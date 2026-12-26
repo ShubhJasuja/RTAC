@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transparent Text on an Image</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background-color: #f2f2f2;
+    }
+
+    .image-container {
+      position: relative;
+      width: min(80vw, 1000px);
+    }
+
+    .image-container img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .image-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      margin: 0;
+      color: rgba(255, 255, 255, 0.7);
+      font-size: clamp(2rem, 8vw, 5rem);
+      font-weight: bold;
+      text-align: center;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="image-container">
+    <img src="../../HTML/ultimus.png" alt="A tree beside a calm lake at sunset">
+    <p class="image-text">Real Time</p>
+  </div>
+</body>
+</html>

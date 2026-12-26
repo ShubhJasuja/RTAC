@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors</title>
+  <style>
+    .example {
+      color: red;
+      background-color: green;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    #message {
+      color: red;
+      background-color: green;
+      padding: 10px;
+    }
+
+    button[type="button"] {
+      color: red;
+      background-color: green;
+      padding: 10px;
+      border: 1px solid red;
+    }
+  </style>
+</head>
+<body>
+  <div class="example">This div is styled with a class selector.</div>
+  <p id="message">This paragraph is styled with an ID selector.</p>
+  <button type="button">This button is styled with an attribute selector.</button>
+</body>
+</html>

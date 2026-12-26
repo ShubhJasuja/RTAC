@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Form</title>
+  <style>
+    form {
+      border: 2px solid red;
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .name-field {
+      margin-bottom: 10px;
+    }
+
+    .gender-field,
+    .dob-field {
+      margin-bottom: 5px;
+    }
+
+    #dob {
+      background-color: #808080;
+    }
+
+    .hobbies-options label {
+      display: inline-block;
+      margin-right: 12px;
+    }
+
+    .button-row {
+      text-align: center;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Information</h1>
+  <form>
+    <div class="name-field">
+      <label for="firstname">First name:</label>
+      <input type="text" id="firstname" name="firstname">
+    </div>
+
+    <div class="name-field">
+      <label for="lastname">Last name:</label>
+      <input type="text" id="lastname" name="lastname">
+    </div>
+
+    <div class="gender-field">
+      <span>Gender:</span>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </div>
+
+    <div class="dob-field">
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+    </div>
+
+    <div>
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="">Select a course</option>
+        <option value="computer-science">Computer Science</option>
+        <option value="business">Business</option>
+        <option value="arts">Arts</option>
+      </select>
+    </div>
+
+    <fieldset>
+      <legend>Hobbies:</legend>
+      <div class="hobbies-options">
+        <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+        <label><input type="checkbox" name="hobbies" value="writing"> Writing</label>
+        <label><input type="checkbox" name="hobbies" value="singing"> Singing</label>
+      </div>
+    </fieldset>
+
+    <div class="button-row">
+      <button type="button">OK</button>
+    </div>
+  </form>
+</body>
+</html>
