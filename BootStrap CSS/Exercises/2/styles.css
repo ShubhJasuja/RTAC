@@ -1,0 +1,86 @@
+body {
+    background-color: #f4f7fb;
+    color: #15243b;
+}
+
+.site-nav {
+    background-color: #102645;
+}
+
+.site-nav .nav-link.active {
+    color: #fff;
+}
+
+.search-form {
+    max-width: 38rem;
+}
+
+.search-icon {
+    position: relative;
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-right: 0.15rem;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    color: #394c65;
+}
+
+.search-icon::after {
+    position: absolute;
+    right: -0.35rem;
+    bottom: -0.15rem;
+    width: 0.4rem;
+    height: 2px;
+    border-radius: 2px;
+    background-color: currentColor;
+    transform: rotate(45deg);
+    content: "";
+}
+
+.carousel-item img {
+    display: block;
+    width: 100%;
+    height: clamp(15rem, 38vw, 24rem);
+    object-fit: cover;
+}
+
+.carousel-item::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #081527c9, #08152755 65%, transparent);
+    pointer-events: none;
+    content: "";
+}
+
+.carousel-caption {
+    z-index: 1;
+    right: 12%;
+    bottom: 25%;
+    left: 12%;
+    padding-block: 0;
+    text-align: left;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 11%;
+    z-index: 2;
+}
+
+.carousel-indicators {
+    z-index: 3;
+}
+
+.table th,
+.table td {
+    padding: 0.8rem 1rem;
+}
+
+.table-responsive {
+    background-color: var(--bs-dark);
+}
+
+[hidden] {
+    display: none !important;
+}

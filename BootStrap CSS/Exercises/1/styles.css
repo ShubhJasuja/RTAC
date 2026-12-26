@@ -1,0 +1,352 @@
+/* 1. SHARED VALUES
+   Change these once to update the header height, brand color and Bootstrap typography. */
+:root {
+    --header-height: 64px;
+    --brand-blue: #084d77;
+    --bs-body-font-family: "Source Sans Pro", Arial, sans-serif;
+    --bs-body-color: #262626;
+}
+
+/* 2. SHARED HEADER (all pages) */
+.site-header {
+    min-height: var(--header-height);
+    padding-block: 0;
+    background: linear-gradient(89deg, #13175b, #07547a);
+    box-shadow: 0 3px 6px #0000001a;
+}
+
+/* Responsive horizontal padding: minimum 1rem, preferred 3.4vw, maximum 3rem. */
+.page-inset {
+    padding-inline: clamp(1rem, 3.4vw, 3rem);
+}
+
+.navbar-brand {
+    min-height: var(--header-height);
+    font-size: 1rem;
+}
+
+.navbar-brand img {
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 0.8rem;
+    line-height: 1.15;
+    font-weight: 600;
+}
+
+.brand-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.045em;
+}
+
+/* Navigation links on the Agents and Reports pages. */
+.site-header .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: var(--header-height);
+    border-bottom: 3px solid transparent;
+    color: #fff;
+    font-size: 0.83rem;
+    white-space: nowrap;
+}
+
+.site-header .nav-link.active {
+    border-bottom-color: #fff;
+}
+
+.site-header .nav-link .bi {
+    font-size: 0.6rem;
+}
+
+/* On larger screens, give the navbar brand and menu more space. */
+@media (min-width: 1200px) {
+    .site-header .navbar-brand {
+        min-width: 200px;
+    }
+    .site-header .navbar-nav .nav-link {
+        justify-content: center;
+        padding-inline: 1.15rem;
+    }
+}
+
+/* Right-side header icons and quick navigation. */
+.header-tools {
+    color: #e7f2fa;
+    font-size: 1.25rem;
+}
+
+.quick-nav {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.55rem;
+    border: 1px solid #ffffff66;
+    color: #ffffffa0;
+    font-size: 0.72rem;
+    white-space: nowrap;
+}
+
+/* A small notification dot positioned relative to its bell icon. */
+.notification {
+    position: relative;
+}
+
+.notification::after {
+    position: absolute;
+    top: 0.15rem;
+    right: 0.02rem;
+    width: 0.34rem;
+    height: 0.34rem;
+    border-radius: 50%;
+    background-color: #f7c544;
+    content: "";
+}
+
+.profile-slot {
+    padding-inline-start: 0.85rem;
+    border-inline-start: 1px solid #ffffff30;
+}
+
+.profile-slot img {
+    object-fit: cover;
+}
+
+/* 3. SHARED BREADCRUMBS (Page7 and Page12) */
+.breadcrumb-bar {
+    padding-block: 0.65rem;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.breadcrumb {
+    font-size: 0.8rem;
+}
+
+.breadcrumb a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 4. PAGE3: MODULE DASHBOARD
+   The Bootstrap grid controls card width; these rules control custom spacing and appearance. */
+.modules-wrap {
+    max-width: 1320px;
+    padding: 4.8rem clamp(1rem, 4vw, 3.75rem);
+}
+
+/* One reusable rule for all module cards. */
+.module-card {
+    min-height: 315px;
+    border-color: #ededed;
+    border-radius: 0.8rem;
+}
+
+.module-card .card-body {
+    padding: 1.85rem;
+}
+
+.module-card p {
+    color: #6b6b6b;
+    line-height: 1.38;
+}
+
+/* A 76px circle with its icon centered horizontally and vertically. */
+.module-icon {
+    display: inline-grid;
+    width: 76px;
+    height: 76px;
+    margin-bottom: 1.25rem;
+    place-items: center;
+    border-radius: 50%;
+    background: #ededed;
+    color: #555;
+    font-size: 2.1rem;
+}
+
+.module-name {
+    min-height: 2.65rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.module-name a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Active module: changes only the highlight colors and heading underline. */
+.module-active {
+    border-color: #d5eafa;
+}
+
+.module-active .module-icon {
+    color: white;
+    background: #0096ff;
+}
+
+.module-active .module-name {
+    color: #057bc1;
+}
+
+.module-active .module-name::after {
+    display: block;
+    width: 3.75rem;
+    height: 0.3rem;
+    margin-top: 0.55rem;
+    border-radius: 1rem;
+    background: #0096ff;
+    content: "";
+}
+
+/* 5. PAGE7: AGENT TOOLBAR AND SHARED BRAND BUTTON */
+.toolbar {
+    font-size: 0.83rem;
+}
+
+.branch-select {
+    width: min(190px, 100%);
+}
+
+/* Customize Bootstrap button colors without recreating its hover and active behavior. */
+.btn-brand {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--brand-blue);
+    --bs-btn-border-color: var(--brand-blue);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #063e61;
+    --bs-btn-hover-border-color: #063e61;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #052f4a;
+    --bs-btn-active-border-color: #052f4a;
+}
+
+/* 6. SHARED TABLES (Page7 and Page12) */
+.table {
+    font-size: 0.86rem;
+}
+
+.table > thead > tr > th {
+    padding-block: 0.95rem;
+    border-bottom: 2px solid var(--brand-blue);
+    color: #666;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.table > tbody > tr > td {
+    height: 68px;
+    border-bottom-color: #eaeaea;
+}
+
+.table > tbody > tr:last-child > td {
+    border-bottom: 0;
+}
+
+.agents-table, .report-table {
+    min-width: 900px;
+}
+
+.table-status, .status-voided {
+    display: inline-block;
+    padding: 0.28rem 0.55rem;
+    border-radius: 0.25rem;
+    color: #6e2020;
+    background: #ffc6c6;
+}
+
+.payment-alert {
+    color: #c50000;
+    font-weight: 700;
+}
+
+.status-posted {
+    background: #fff1bf;
+    color: #644c00;
+}
+
+/* 7. PAGE7: AGENT DRAWER
+   The custom Bootstrap variable sets its width, and top keeps it below the header. */
+.agent-drawer.offcanvas-end {
+    --bs-offcanvas-width: min(100vw, 441px);
+    top: var(--header-height);
+}
+
+.offcanvas-backdrop {
+    top: var(--header-height);
+}
+
+.offcanvas-backdrop.show {
+    opacity: 0.28;
+}
+
+.agent-drawer .offcanvas-header,
+.agent-drawer .offcanvas-body {
+    padding-inline: clamp(1rem, 3.8vw, 2rem);
+}
+
+.agent-drawer .offcanvas-title {
+    color: var(--brand-blue);
+    font-size: 1.125rem;
+}
+
+.agent-drawer .form-label {
+    color: #606060;
+    font-size: 0.78rem;
+    margin-bottom: 0.25rem;
+}
+
+/* 8. PAGE12: COLLECTION REPORT SUMMARY */
+.report-card .card-body {
+    padding: clamp(1rem, 2vw, 1.75rem);
+}
+
+.report-summary {
+    margin-bottom: 0.75rem;
+}
+
+.report-metric {
+    padding-inline-end: 1.5rem;
+    border-inline-end: 1px solid #eaeaea;
+}
+
+.report-metric:last-child {
+    border-inline-end: 0;
+}
+
+.report-metric i {
+    font-size: 1.35rem;
+    color: var(--brand-blue);
+}
+
+.report-metric dt {
+    color: #626262;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.report-metric dd {
+    margin: 0;
+    color: #18385f;
+    font-weight: 700;
+}
+
+/* JavaScript uses the HTML hidden attribute when a row does not match the report filters. */
+[hidden] {
+    display: none !important;
+}
+
+/* 9. MOBILE RULES: reduce spacing on small screens. */
+@media (max-width: 575px) {
+    .modules-wrap {
+        padding-block: 1.75rem;
+    }
+    .module-card {
+        min-height: 0;
+    }
+    .report-metric {
+        padding-inline-end: 0.65rem;
+    }
+}
+

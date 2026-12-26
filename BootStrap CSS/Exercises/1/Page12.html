@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Collection Report | Ultimus</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header class="navbar navbar-expand-lg navbar-dark site-header">
+            <div class="container-fluid page-inset">
+                <a href="Page3.html" class="navbar-brand d-flex align-items-center gap-2">
+                    <img width="64" height="44" src="assets/company-logo.png" alt="">
+                    <span class="brand-name">Mobile Collection<br>&amp; payments</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="Page3.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Page7.html">Agents</a></li>
+                        <li class="nav-item"><span class="nav-link">Accounts <i class="bi bi-caret-down-fill" aria-hidden="true"></i></span></li>
+                        <li class="nav-item"><span class="nav-link">Micro Finance <i class="bi bi-caret-down-fill" aria-hidden="true"></i></span></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="Page12.html">Reports</a></li>
+                    </ul>
+                </div>
+                <div class="header-tools d-none d-md-flex align-items-center gap-3 ms-auto">
+                    <span class="quick-nav"><img src="assets/headset.svg" width="22" height="17" alt="">Shortcuts for Quick Nav</span>
+                    <span role="img" aria-label="Information"><i class="bi bi-info-circle" aria-hidden="true"></i></span>
+                    <span role="img" aria-label="Settings"><i class="bi bi-gear" aria-hidden="true"></i></span>
+                    <span class="notification" role="img" aria-label="Notifications"><i class="bi bi-bell" aria-hidden="true"></i></span>
+                    <span class="profile-slot"><img class="rounded-circle" src="assets/avatar.png" width="32" height="32" alt="User profile"></span>
+                </div>
+            </div>
+        </header>
+        <nav class="breadcrumb-bar page-inset" aria-label="Breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="Page3.html">Home</a></li>
+                <li class="breadcrumb-item ">Reports</li>
+                <li class="breadcrumb-item active" aria-current="page">Collection Report</li>
+            </ol>
+        </nav>
+        <main class="page-inset py-2">
+            <h1 class="visually-hidden">Collection Report</h1>
+            <div class="d-flex justify-content-end mb-3">
+                <button type="button" class="btn btn-brand btn-sm" data-bs-toggle="collapse" data-bs-target="#reportFilters" aria-expanded="false" aria-controls="reportFilters">Show Filter <i class="bi bi-funnel" aria-hidden="true"></i></button>
+            </div>
+            <div class="collapse mb-3" id="reportFilters">
+                <div class="card card-body">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label class="form-label" for="accountSearch">Account name</label>
+                            <input class="form-control" id="accountSearch" type="search">
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label" for="reportStatus">Status</label>
+                            <select class="form-select" id="reportStatus"><option value="">All statuses</option><option>Posted</option><option>Voided</option></select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <section class="card shadow-sm report-card" aria-label="Collection results">
+                <div class="card-body">
+                    <dl class="report-summary d-flex flex-wrap gap-3">
+                        <div class="report-metric d-flex align-items-center gap-2">
+                            <i class="bi bi-person" aria-hidden="true"></i>
+                            <div>
+                                <dt>Agent</dt>
+                                <dd>Raj (Main Agent)</dd>
+                            </div>
+                        </div>
+                        <div class="report-metric d-flex align-items-center gap-2">
+                            <i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i>
+                            <div>
+                                <dt>Records</dt>
+                                <dd>6</dd>
+                            </div>
+                        </div>
+                        <div class="report-metric d-flex align-items-center gap-2">
+                            <i class="bi bi-cash-stack" aria-hidden="true"></i>
+                            <div>
+                                <dt>Amount</dt>
+                                <dd>775</dd>
+                            </div>
+                        </div>
+                    </dl>
+                    <div class="table-responsive">
+                        <table class="table report-table align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Date &amp; Time</th>
+                                    <th scope="col">Branch</th>
+                                    <th scope="col">Agent</th>
+                                    <th scope="col">Account Name</th>
+                                    <th scope="col">A/c Number</th>
+                                    <th scope="col">Amount</th>
+                                    <th scope="col">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="reportRows">
+                                <tr data-status="Posted">
+                                    <td><time datetime="2021-11-14T12:51:52">14/11/2021 12:51:52 pm</time></td>
+                                    <td>Solapur</td>
+                                    <td>Raj (Main Agent)</td>
+                                    <td>Anande Hanuman B</td>
+                                    <td>49000823</td>
+                                    <td>100 CR</td>
+                                    <td><span class="badge status-posted">Posted</span></td>
+                                </tr>
+                                <tr data-status="Posted">
+                                    <td><time datetime="2021-11-14T12:51:52">14/11/2021 12:51:52 pm</time></td>
+                                    <td>Solapur</td>
+                                    <td>Raj (Main Agent)</td>
+                                    <td>Tawar Pradip Par</td>
+                                    <td>49000331</td>
+                                    <td>50 CR</td>
+                                    <td><span class="badge status-posted">Posted</span></td>
+                                </tr>
+                                <tr data-status="Posted">
+                                    <td><time datetime="2021-11-14T12:51:52">14/11/2021 12:51:52 pm</time></td>
+                                    <td>Solapur</td>
+                                    <td>Raj (Main Agent)</td>
+                                    <td>Chavan Pavan Roh</td>
+                                    <td>49000521</td>
+                                    <td>200 CR</td>
+                                    <td><span class="badge status-posted">Posted</span></td>
+                                </tr>
+                                <tr data-status="Posted">
+                                    <td><time datetime="2021-11-14T12:51:52">14/11/2021 12:51:52 pm</time></td>
+                                    <td>Solapur</td>
+                                    <td>Raj (Main Agent)</td>
+                                    <td>Desmuk Sudakar M</td>
+                                    <td>49000322</td>
+                                    <td>200 CR</td>
+                                    <td><span class="badge status-posted">Posted</span></td>
+                                </tr>
+                                <tr data-status="Voided">
+                                    <td><time datetime="2021-11-14T12:51:52">14/11/2021 12:51:52 pm</time></td>
+                                    <td>Solapur</td>
+                                    <td>Raj (Main Agent)</td>
+                                    <td>Deshmukh Jayashri</td>
+                                    <td>24161771</td>
+                                    <td>4,300</td>
+                                    <td><span class="badge status-voided">Voided</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p id="noReports" class="text-secondary my-3" hidden>No matching transactions.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            const accountSearch = document.getElementById('accountSearch');
+            const statusFilter = document.getElementById('reportStatus');
+            const reportRows = document.querySelectorAll('#reportRows tr');
+            const noReports = document.getElementById('noReports');
+
+            function filterReports() {
+                const searchText = accountSearch.value.trim().toLowerCase();
+                const selectedStatus = statusFilter.value;
+                let hasMatchingRow = false;
+
+                for (const row of reportRows) {
+                    const accountName = row.cells[3].textContent.toLowerCase();
+                    const rowStatus = row.dataset.status;
+
+                    const matchesAccount = accountName.includes(searchText);
+                    const matchesStatus = selectedStatus === '' || rowStatus === selectedStatus;
+
+                    if (matchesAccount && matchesStatus) {
+                        row.hidden = false;
+                        hasMatchingRow = true;
+                    } else {
+                        row.hidden = true;
+                    }
+                }
+
+                noReports.hidden = hasMatchingRow;
+            }
+
+            accountSearch.addEventListener('input', filterReports);
+            statusFilter.addEventListener('change', filterReports);
+        </script>
+    </body>
+</html>

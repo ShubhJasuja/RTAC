@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Customer Portal</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="vendor/bootstrap.bundle.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md site-nav" data-bs-theme="dark" aria-label="Main menu">
+        <div class="container">
+            <a class="navbar-brand fw-semibold" href="#">Customer Portal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu" aria-controls="mainMenu"
+                    aria-expanded="false" aria-label="Toggle menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                    <li class="nav-item"><a class="nav-link active" href="#customers">Customer</a></li>
+                    <li class="nav-item">
+                        <button class="nav-link" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#adminInfo" aria-controls="adminInfo"
+                                aria-expanded="false">Admin</button>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#slideshow-settings">Settings</a></li>
+                </ul>
+                <button class="btn btn-outline-light btn-sm" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#adminInfo" aria-controls="adminInfo" aria-expanded="false">
+                    Information
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 py-lg-5">
+        <h1 class="visually-hidden">Customer portal</h1>
+
+        <div class="collapse" id="adminInfo">
+            <section class="card mb-4 border-0 shadow-sm" aria-labelledby="adminHeading">
+                <div class="card-body p-4">
+                    <h2 class="h5 mb-3" id="adminHeading">Administrator details</h2>
+                    <dl class="row mb-0">
+                        <div class="col-6 col-lg-3 mb-3 mb-lg-0">
+                            <dt>Name</dt><dd class="mb-0">Anika Sharma</dd>
+                        </div>
+                        <div class="col-6 col-lg-2 mb-3 mb-lg-0">
+                            <dt>Age</dt><dd class="mb-0">32</dd>
+                        </div>
+                        <div class="col-8 col-lg-5">
+                            <dt>Address</dt><dd class="mb-0">42 Lake View Road, Pune</dd>
+                        </div>
+                        <div class="col-4 col-lg-2">
+                            <dt>ID number</dt><dd class="mb-0">ADM-014</dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+        </div>
+
+        <form id="searchForm" class="mb-4 search-form" role="search">
+            <label class="form-label fw-semibold" for="customerSearch">Search customers</label>
+            <div class="input-group">
+                <span class="input-group-text" aria-hidden="true"><span class="search-icon"></span></span>
+                <input class="form-control" type="search" id="customerSearch" placeholder="Search by name, ID, or city">
+                <button class="btn btn-primary" type="submit">Search</button>
+            </div>
+        </form>
+
+        <section aria-label="Workplace slideshow">
+            <div id="workplaceSlides" class="carousel slide carousel-fade rounded-4 overflow-hidden"
+                 data-bs-interval="6000" aria-roledescription="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#workplaceSlides" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#workplaceSlides" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#workplaceSlides" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#workplaceSlides" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/workspace.png" alt="A bright office workspace by a window">
+                        <div class="carousel-caption"><h2 class="h3 mb-0">Workspace</h2></div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/planning.png" alt="Colleagues planning together in a conference room">
+                        <div class="carousel-caption"><h2 class="h3 mb-0">Planning</h2></div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/service.png" alt="A support employee at a service counter">
+                        <div class="carousel-caption"><h2 class="h3 mb-0">Customer service</h2></div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/operations.png" alt="An operations desk overlooking the city at night">
+                        <div class="carousel-caption"><h2 class="h3 mb-0">Operations</h2></div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#workplaceSlides" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#workplaceSlides" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <div id="slideshow-settings" class="d-flex justify-content-end mt-2">
+                <button class="btn btn-outline-secondary btn-sm" type="button" id="slideshowToggle">Pause slideshow</button>
+            </div>
+        </section>
+
+        <section id="customers" class="mt-4" aria-labelledby="customerHeading">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                <h2 class="h4 mb-0" id="customerHeading">Customer records</h2>
+                <span class="text-secondary small" id="recordCount" role="status">4 records</span>
+            </div>
+            <div class="table-responsive rounded-3">
+                <table class="table table-dark table-striped align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">Customer ID</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">City</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customerRows">
+                        <tr><th scope="row">C-001</th><td>Aarav Mehta</td><td>Pune</td><td>Active</td></tr>
+                        <tr><th scope="row">C-002</th><td>Neha Patel</td><td>Solapur</td><td>Active</td></tr>
+                        <tr><th scope="row">C-003</th><td>Vikram Nair</td><td>Mumbai</td><td>Pending</td></tr>
+                        <tr><th scope="row">C-004</th><td>Isha Joshi</td><td>Kolhapur</td><td>Active</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-secondary mt-3 mb-0" id="emptyTable" hidden>No customers match your search.</p>
+        </section>
+    </main>
+</body>
+</html>
